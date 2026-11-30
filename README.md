@@ -1,25 +1,32 @@
 # Cybersecurity Learning Series
 
-A collection of hands-on labs, investigation projects, CTF write-ups, and notes documenting how I'm building practical skills in defensive cybersecurity and IT.
+A collection of hands-on labs, security investigations, technical exercises, and notes documenting my development in defensive cybersecurity.
 
-This repository is the working record behind my main portfolio:
+My learning is focused on understanding how systems behave, investigating suspicious activity, analysing security evidence, and developing practical skills in security monitoring and incident investigation.
 
-**[View my Cybersecurity Portfolio →](https://mwaithakake.github.io/Martha-Waithaka/)**
-
----
-
-## What's in this repository
+## Repository Contents
 
 | Folder | Contents |
 |---|---|
-| `/projects` | Investigation, detection, and infrastructure projects, documented with evidence, findings, and limitations |
-| `/labs` | Guided hands-on lab exercises |
-| `/CTFs` | Capture-the-flag challenge write-ups |
-| `/Notes` | Study notes on tools, systems, and concepts |
+| `/projects` | Independent and guided investigations, detection projects, and technical implementations documented through evidence, findings, and limitations |
+| `/labs` | Hands-on exercises for building and reinforcing practical cybersecurity and IT skills |
+| `/CTFs` | Capture-the-flag exercises and challenge write-ups |
+| `/Notes` | Technical notes on security tools, systems, concepts, and investigation techniques |
 
----
+## Investigation Approach
 
-## How to read it
+My investigation work focuses on examining available evidence, correlating events, establishing timelines, and understanding what occurred.
 
-This repository is a record of progress. Some entries are guided learning exercises, while others are projects where I worked more independently. I revisit and improve earlier work as my understanding develops, rather than treating a completed lab as the end of the learning.
+Where applicable, I document:
 
+- **Objective** — What I am investigating
+- **Evidence** — Logs, telemetry, network traffic, and other relevant artifacts
+- **Analysis** — How the evidence connects and what it indicates
+- **Findings** — What I can establish from the available evidence
+- **Limitations** — What cannot be confirmed or what additional evidence would be needed
+
+## Learning Philosophy
+
+This repository reflects an ongoing learning process. Some exercises are guided, while others involve more independent investigation and analysis.
+
+I revisit earlier work, build on existing knowledge, and document not only what I did, but also what the evidence reveals, what I learned, and where my understanding is still developing.
